@@ -86,10 +86,17 @@ class LokalnaPretraga(Pretraga):
         
         # Šaljemo čiste parove (sekvenca, ocene)
         poruka = [(sek, tuple(ocene)) for sek, ocene, *rest in izabrani]
-        for red in self.izlazni_redovi:
+        """for red in self.izlazni_redovi:
             red.put((self.moj_id, poruka))
         self.broj_poslatih += len(poruka) * len(self.izlazni_redovi)
-
+        """
+        for red in self.izlazni_redovi:
+            try:
+                red.put_nowait((self.moj_id, poruka))
+                self.broj_poslatih += len(poruka)
+            except queue_mod.Full:
+                pass
+            
     def _iteracija(self):
         novi = []
         self._prijem(novi)
