@@ -11,12 +11,12 @@
 
 | Oznaka pokretanja | Vreme (s) | Prosečna iteracija | Broj evaluacija | Veličina arhive | Hipervolumen (HV3D) | Tačke iz drugog proc. | Poslato / Primljeno (prosek) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| P1 (1x1, sekvencijalno) | 20.48s | 103.44ms | 4000 | 5.3 | 0.2168 | 0.0 | 0 / 0 |
-| P2 (1x4, višenitno) | 7.02s | 35.44ms | 4000 | 2.0 | 0.2981 | 0.0 | 0 / 0 |
-| P3 (4x1, prsten, iste lam, E=5) | 5.08s | 105.84ms | 4000 | 2.3 | 0.2272 | 1.7 | 55 / 21 |
-| P4 (4x1, prsten, različite lam, E=5) | 5.09s | 106.05ms | 4000 | 5.0 | 0.2336 | 3.7 | 110 / 42 |
-| P5 (4x1, zvezda, različite lam, E=5) | 5.06s | 105.41ms | 4000 | 5.0 | 0.2897 | 3.7 | 188 / 57 |
-| P6 (4x1, prsten, različite lam, E=1) | 5.07s | 105.62ms | 4000 | 4.3 | 0.3035 | 4.0 | 639 / 64 |
+| P1 (1x1, sekvencijalno) | 20.61s | 104.11ms | 4000 | 5.3 | 0.2168 | 0.0 | 0 / 0 |
+| P2 (1x4, višenitno) | 6.99s | 35.30ms | 4000 | 2.0 | 0.2981 | 0.0 | 0 / 0 |
+| P3 (4x1, prsten, iste lam, E=5) | 5.02s | 104.52ms | 4000 | 1.7 | 0.2215 | 1.7 | 48 / 18 |
+| P4 (4x1, prsten, različite lam, E=5) | 5.10s | 106.35ms | 4000 | 4.7 | 0.2464 | 3.7 | 108 / 36 |
+| P5 (4x1, zvezda, različite lam, E=5) | 5.09s | 106.12ms | 4000 | 6.0 | 0.2443 | 5.0 | 184 / 58 |
+| P6 (4x1, prsten, različite lam, E=1) | 5.15s | 107.25ms | 4000 | 4.3 | 0.2462 | 4.0 | 606 / 47 |
 
 ---
 
@@ -27,7 +27,7 @@
 - **Specifični parametri:** `T=1, P=1, lam=2.0`
 
 ### Seme `1`
-- **Ukupno vreme:** `20.14 s` | **Iteracija:** `198` (`101.72 ms/iter`)
+- **Ukupno vreme:** `20.51 s` | **Iteracija:** `198` (`103.59 ms/iter`)
 - **Evaluacije:** `4000` | **Veličina arhive:** `2` | **HV3D:** `0.2394`
 - **Rasponi ocena (Z | V | I):** `[4.50-4.59] | [2.08-9.00] | [3.00-4.06]`
 - **Konačna arhiva (sekvenca -> ocene):**
@@ -35,14 +35,14 @@
   - `TEIYQAGSKPCNGVEGFNCYFPLQSYGFQPTN` -> `(4.5000, 9.0000, 3.0000)`
 
 ### Seme `42`
-- **Ukupno vreme:** `20.32 s` | **Iteracija:** `198` (`102.63 ms/iter`)
+- **Ukupno vreme:** `20.41 s` | **Iteracija:** `198` (`103.10 ms/iter`)
 - **Evaluacije:** `4000` | **Veličina arhive:** `1` | **HV3D:** `0.2200`
 - **Rasponi ocena (Z | V | I):** `[4.50-4.50] | [9.00-9.00] | [3.00-3.00]`
 - **Konačna arhiva (sekvenca -> ocene):**
   - `TEIYQAGSKPCNGVEGFNCYFPLQSYGFQPTN` -> `(4.5000, 9.0000, 3.0000)`
 
 ### Seme `100`
-- **Ukupno vreme:** `20.98 s` | **Iteracija:** `198` (`105.97 ms/iter`)
+- **Ukupno vreme:** `20.92 s` | **Iteracija:** `198` (`105.63 ms/iter`)
 - **Evaluacije:** `4000` | **Veličina arhive:** `13` | **HV3D:** `0.1909`
 - **Rasponi ocena (Z | V | I):** `[1.79-5.96] | [2.46-5.50] | [1.50-5.18]`
 - **Konačna arhiva (sekvenca -> ocene):**
@@ -65,14 +65,14 @@
 - **Specifični parametri:** `T=4, P=1, lam=2.0`
 
 ### Seme `1`
-- **Ukupno vreme:** `7.02 s` | **Iteracija:** `198` (`35.43 ms/iter`)
+- **Ukupno vreme:** `6.97 s` | **Iteracija:** `198` (`35.18 ms/iter`)
 - **Evaluacije:** `4000` | **Veličina arhive:** `1` | **HV3D:** `0.2200`
 - **Rasponi ocena (Z | V | I):** `[4.50-4.50] | [9.00-9.00] | [3.00-3.00]`
 - **Konačna arhiva (sekvenca -> ocene):**
   - `TEIYQAGSKPCNGVEGFNCYFPLQSYGFQPTN` -> `(4.5000, 9.0000, 3.0000)`
 
 ### Seme `42`
-- **Ukupno vreme:** `7.00 s` | **Iteracija:** `198` (`35.35 ms/iter`)
+- **Ukupno vreme:** `6.95 s` | **Iteracija:** `198` (`35.08 ms/iter`)
 - **Evaluacije:** `4000` | **Veličina arhive:** `2` | **HV3D:** `0.3088`
 - **Rasponi ocena (Z | V | I):** `[4.50-6.29] | [2.54-9.00] | [3.00-5.46]`
 - **Konačna arhiva (sekvenca -> ocene):**
@@ -80,7 +80,7 @@
   - `TEIYQAGSKPCNGVEGFNCYFPLQSYGFQPTN` -> `(4.5000, 9.0000, 3.0000)`
 
 ### Seme `100`
-- **Ukupno vreme:** `7.04 s` | **Iteracija:** `198` (`35.54 ms/iter`)
+- **Ukupno vreme:** `7.06 s` | **Iteracija:** `198` (`35.65 ms/iter`)
 - **Evaluacije:** `4000` | **Veličina arhive:** `3` | **HV3D:** `0.3654`
 - **Rasponi ocena (Z | V | I):** `[1.79-7.18] | [2.87-9.00] | [3.00-6.23]`
 - **Konačna arhiva (sekvenca -> ocene):**
@@ -93,45 +93,43 @@
 - **Specifični parametri:** `T=1, P=4, topologija=prsten, lam=[2.0]*4, K=6, E=5`
 
 ### Seme `1`
-- **Ukupno vreme:** `5.12 s` | **Iteracija:** `48.0` (`106.71 ms/iter`)
+- **Ukupno vreme:** `4.99 s` | **Iteracija:** `48.0` (`104.02 ms/iter`)
 - **Evaluacije:** `4000` | **Veličina arhive:** `1` | **HV3D:** `0.2200`
 - **Rasponi ocena (Z | V | I):** `[4.50-4.50] | [9.00-9.00] | [3.00-3.00]`
-- **Razmena ukupno:** poslato `47`, primljeno `17`, tačaka iz drugog procesa u konačnoj arhivi `1`
+- **Razmena ukupno:** poslato `45`, primljeno `18`, tačaka iz drugog procesa u konačnoj arhivi `1`
 - **Statistika po procesu:**
   - Proces `0` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`16`, primljeno=`4`, tuđih u lokalnoj arhivi=`1`
-  - Proces `1` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`9`, primljeno=`8`, tuđih u lokalnoj arhivi=`1`
-  - Proces `2` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`10`, primljeno=`3`, tuđih u lokalnoj arhivi=`0`
-  - Proces `3` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`12`, primljeno=`2`, tuđih u lokalnoj arhivi=`1`
+  - Proces `1` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`9`, primljeno=`10`, tuđih u lokalnoj arhivi=`1`
+  - Proces `2` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`10`, primljeno=`2`, tuđih u lokalnoj arhivi=`0`
+  - Proces `3` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`10`, primljeno=`2`, tuđih u lokalnoj arhivi=`1`
 - **Konačna arhiva (sekvenca -> ocene):**
   - `TEIYQAGSKPCNGVEGFNCYFPLQSYGFQPTN` -> `(4.5000, 9.0000, 3.0000)`
 
 ### Seme `42`
-- **Ukupno vreme:** `5.13 s` | **Iteracija:** `48.0` (`106.80 ms/iter`)
-- **Evaluacije:** `4000` | **Veličina arhive:** `5` | **HV3D:** `0.2417`
-- **Rasponi ocena (Z | V | I):** `[2.00-4.50] | [1.56-9.00] | [3.00-4.00]`
-- **Razmena ukupno:** poslato `80`, primljeno `34`, tačaka iz drugog procesa u konačnoj arhivi `3`
+- **Ukupno vreme:** `5.00 s` | **Iteracija:** `48.0` (`104.23 ms/iter`)
+- **Evaluacije:** `4000` | **Veličina arhive:** `3` | **HV3D:** `0.2244`
+- **Rasponi ocena (Z | V | I):** `[1.72-4.50] | [2.25-9.00] | [3.00-3.23]`
+- **Razmena ukupno:** poslato `60`, primljeno `27`, tačaka iz drugog procesa u konačnoj arhivi `3`
 - **Statistika po procesu:**
-  - Proces `0` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`19`, primljeno=`10`, tuđih u lokalnoj arhivi=`2`
-  - Proces `1` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`21`, primljeno=`9`, tuđih u lokalnoj arhivi=`3`
-  - Proces `2` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`20`, primljeno=`9`, tuđih u lokalnoj arhivi=`2`
-  - Proces `3` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`20`, primljeno=`6`, tuđih u lokalnoj arhivi=`1`
+  - Proces `0` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`10`, primljeno=`12`, tuđih u lokalnoj arhivi=`2`
+  - Proces `1` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`15`, primljeno=`4`, tuđih u lokalnoj arhivi=`1`
+  - Proces `2` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`14`, primljeno=`5`, tuđih u lokalnoj arhivi=`1`
+  - Proces `3` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`21`, primljeno=`6`, tuđih u lokalnoj arhivi=`1`
 - **Konačna arhiva (sekvenca -> ocene):**
   - `TEIYQAGSKPCNGVEGFNCYFPLQSYGFQPTN` -> `(4.5000, 9.0000, 3.0000)`
-  - `REIYQAGSTPCNGVKGVNCYHPLQSYGFQPTF` -> `(3.8600, 1.5600, 3.7000)`
-  - `TEIYQAGSTPCNGVRGFNCYHPLQSYGFQPTH` -> `(3.6600, 2.1400, 3.3500)`
-  - `TEIYQAGSTPCNGVRGVNCYHPLQSYGFQPTF` -> `(3.6400, 1.6700, 3.4300)`
-  - `TEIYQAGSTPCNGVKGFNCYFPLQSYGFQPTY` -> `(2.0000, 5.0000, 4.0000)`
+  - `TEIYQAGSTPCNGVKGFNCYHPMQSYGFQPTF` -> `(3.3500, 2.2500, 3.2100)`
+  - `TEIYQAGSTPCNGVKGFNCYFPLQSYGFQPTF` -> `(1.7200, 4.2200, 3.2300)`
 
 ### Seme `100`
-- **Ukupno vreme:** `4.99 s` | **Iteracija:** `48.0` (`104.00 ms/iter`)
+- **Ukupno vreme:** `5.05 s` | **Iteracija:** `48.0` (`105.30 ms/iter`)
 - **Evaluacije:** `4000` | **Veličina arhive:** `1` | **HV3D:** `0.2200`
 - **Rasponi ocena (Z | V | I):** `[4.50-4.50] | [9.00-9.00] | [3.00-3.00]`
-- **Razmena ukupno:** poslato `39`, primljeno `11`, tačaka iz drugog procesa u konačnoj arhivi `1`
+- **Razmena ukupno:** poslato `38`, primljeno `8`, tačaka iz drugog procesa u konačnoj arhivi `1`
 - **Statistika po procesu:**
   - Proces `0` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`11`, primljeno=`1`, tuđih u lokalnoj arhivi=`0`
   - Proces `1` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`9`, primljeno=`4`, tuđih u lokalnoj arhivi=`1`
-  - Proces `2` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`10`, primljeno=`3`, tuđih u lokalnoj arhivi=`1`
-  - Proces `3` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`9`, primljeno=`3`, tuđih u lokalnoj arhivi=`1`
+  - Proces `2` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`9`, primljeno=`2`, tuđih u lokalnoj arhivi=`0`
+  - Proces `3` (`lam=2.0`): eval=`1000`, iter=`48`, poslato=`9`, primljeno=`1`, tuđih u lokalnoj arhivi=`0`
 - **Konačna arhiva (sekvenca -> ocene):**
   - `TEIYQAGSKPCNGVEGFNCYFPLQSYGFQPTN` -> `(4.5000, 9.0000, 3.0000)`
 
@@ -140,77 +138,81 @@
 - **Specifični parametri:** `T=1, P=4, topologija=prsten, lam=[0.707, 1.414, 2.828, 5.657], K=6, E=5`
 
 ### Seme `1`
-- **Ukupno vreme:** `5.10 s` | **Iteracija:** `48.0` (`106.28 ms/iter`)
-- **Evaluacije:** `4000` | **Veličina arhive:** `3` | **HV3D:** `0.2496`
-- **Rasponi ocena (Z | V | I):** `[1.79-4.66] | [2.80-9.00] | [3.00-4.21]`
-- **Razmena ukupno:** poslato `81`, primljeno `37`, tačaka iz drugog procesa u konačnoj arhivi `2`
+- **Ukupno vreme:** `5.13 s` | **Iteracija:** `48.0` (`106.79 ms/iter`)
+- **Evaluacije:** `4000` | **Veličina arhive:** `5` | **HV3D:** `0.2118`
+- **Rasponi ocena (Z | V | I):** `[1.79-4.99] | [2.63-7.63] | [2.53-4.59]`
+- **Razmena ukupno:** poslato `74`, primljeno `30`, tačaka iz drugog procesa u konačnoj arhivi `4`
 - **Statistika po procesu:**
-  - Proces `0` (`lam=0.707`): eval=`1000`, iter=`48`, poslato=`18`, primljeno=`9`, tuđih u lokalnoj arhivi=`1`
-  - Proces `1` (`lam=1.414`): eval=`1000`, iter=`48`, poslato=`18`, primljeno=`9`, tuđih u lokalnoj arhivi=`2`
-  - Proces `2` (`lam=2.828`): eval=`1000`, iter=`48`, poslato=`23`, primljeno=`9`, tuđih u lokalnoj arhivi=`1`
-  - Proces `3` (`lam=5.657`): eval=`1000`, iter=`48`, poslato=`22`, primljeno=`10`, tuđih u lokalnoj arhivi=`2`
+  - Proces `0` (`lam=0.707`): eval=`1000`, iter=`48`, poslato=`20`, primljeno=`8`, tuđih u lokalnoj arhivi=`1`
+  - Proces `1` (`lam=1.414`): eval=`1000`, iter=`48`, poslato=`15`, primljeno=`10`, tuđih u lokalnoj arhivi=`4`
+  - Proces `2` (`lam=2.828`): eval=`1000`, iter=`48`, poslato=`20`, primljeno=`4`, tuđih u lokalnoj arhivi=`1`
+  - Proces `3` (`lam=5.657`): eval=`1000`, iter=`48`, poslato=`19`, primljeno=`8`, tuđih u lokalnoj arhivi=`2`
 - **Konačna arhiva (sekvenca -> ocene):**
+  - `TEIYQAGSTPCNGVKGFNCYHPLQSYGFQPTY` -> `(4.9900, 2.6300, 4.5900)`
   - `TEIYQAGSTPCNGVAGFNCYYPLQSYGFQPTY` -> `(4.6600, 2.8000, 4.2100)`
-  - `TEIYQAGSKPCNGVEGFNCYFPLQSYGFQPTN` -> `(4.5000, 9.0000, 3.0000)`
-  - `TEIYQAGSTPCNGVKGFNCYYPLQSYGFQPTY` -> `(1.7900, 4.2000, 3.2800)`
+  - `TEIYQAGSRPCNGVEGFNCYFPLQSYGFQPTN` -> `(3.7700, 7.6300, 2.5300)`
+  - `TEIYQAGSTPCNGVLGFNCYYPLQSYGFQPTY` -> `(2.4800, 2.9400, 2.6200)`
+  - `TEIYQAGSTPCNGVRGFNCYFPLQSYGFQPTY` -> `(1.7900, 4.4100, 3.3900)`
 
 ### Seme `42`
-- **Ukupno vreme:** `5.08 s` | **Iteracija:** `48.0` (`105.80 ms/iter`)
-- **Evaluacije:** `4000` | **Veličina arhive:** `3` | **HV3D:** `0.2642`
-- **Rasponi ocena (Z | V | I):** `[2.00-5.01] | [2.69-9.00] | [3.00-4.34]`
-- **Razmena ukupno:** poslato `76`, primljeno `25`, tačaka iz drugog procesa u konačnoj arhivi `2`
+- **Ukupno vreme:** `5.14 s` | **Iteracija:** `48.0` (`107.02 ms/iter`)
+- **Evaluacije:** `4000` | **Veličina arhive:** `4` | **HV3D:** `0.2712`
+- **Rasponi ocena (Z | V | I):** `[2.00-5.19] | [2.18-9.00] | [3.00-4.54]`
+- **Razmena ukupno:** poslato `77`, primljeno `27`, tačaka iz drugog procesa u konačnoj arhivi `3`
 - **Statistika po procesu:**
-  - Proces `0` (`lam=0.707`): eval=`1000`, iter=`48`, poslato=`16`, primljeno=`7`, tuđih u lokalnoj arhivi=`2`
-  - Proces `1` (`lam=1.414`): eval=`1000`, iter=`48`, poslato=`21`, primljeno=`7`, tuđih u lokalnoj arhivi=`2`
-  - Proces `2` (`lam=2.828`): eval=`1000`, iter=`48`, poslato=`18`, primljeno=`6`, tuđih u lokalnoj arhivi=`1`
-  - Proces `3` (`lam=5.657`): eval=`1000`, iter=`48`, poslato=`21`, primljeno=`5`, tuđih u lokalnoj arhivi=`3`
+  - Proces `0` (`lam=0.707`): eval=`1000`, iter=`48`, poslato=`16`, primljeno=`8`, tuđih u lokalnoj arhivi=`4`
+  - Proces `1` (`lam=1.414`): eval=`1000`, iter=`48`, poslato=`20`, primljeno=`7`, tuđih u lokalnoj arhivi=`1`
+  - Proces `2` (`lam=2.828`): eval=`1000`, iter=`48`, poslato=`19`, primljeno=`6`, tuđih u lokalnoj arhivi=`1`
+  - Proces `3` (`lam=5.657`): eval=`1000`, iter=`48`, poslato=`22`, primljeno=`6`, tuđih u lokalnoj arhivi=`3`
 - **Konačna arhiva (sekvenca -> ocene):**
+  - `TEIYQAGSTPCNGVAGFNCYHTLQSYGFQPTY` -> `(5.1900, 2.1800, 4.5400)`
   - `TEIYQAGSTPCNGVEGFNCYHPLQSYGFQPTY` -> `(5.0100, 2.6900, 4.3400)`
   - `TEIYQAGSKPCNGVEGFNCYFPLQSYGFQPTN` -> `(4.5000, 9.0000, 3.0000)`
   - `TEIYQAGSTPCNGVKGFNCYFPLQSYGFQPTY` -> `(2.0000, 5.0000, 4.0000)`
 
 ### Seme `100`
-- **Ukupno vreme:** `5.09 s` | **Iteracija:** `48.0` (`106.05 ms/iter`)
-- **Evaluacije:** `4000` | **Veličina arhive:** `9` | **HV3D:** `0.1871`
-- **Rasponi ocena (Z | V | I):** `[2.00-5.70] | [2.37-5.50] | [1.50-4.97]`
-- **Razmena ukupno:** poslato `173`, primljeno `63`, tačaka iz drugog procesa u konačnoj arhivi `7`
+- **Ukupno vreme:** `5.05 s` | **Iteracija:** `48.0` (`105.23 ms/iter`)
+- **Evaluacije:** `4000` | **Veličina arhive:** `5` | **HV3D:** `0.2563`
+- **Rasponi ocena (Z | V | I):** `[3.77-6.30] | [2.53-7.63] | [2.53-5.46]`
+- **Razmena ukupno:** poslato `172`, primljeno `51`, tačaka iz drugog procesa u konačnoj arhivi `4`
 - **Statistika po procesu:**
-  - Proces `0` (`lam=0.707`): eval=`1000`, iter=`48`, poslato=`43`, primljeno=`12`, tuđih u lokalnoj arhivi=`1`
-  - Proces `1` (`lam=1.414`): eval=`1000`, iter=`48`, poslato=`49`, primljeno=`13`, tuđih u lokalnoj arhivi=`4`
-  - Proces `2` (`lam=2.828`): eval=`1000`, iter=`48`, poslato=`41`, primljeno=`21`, tuđih u lokalnoj arhivi=`7`
-  - Proces `3` (`lam=5.657`): eval=`1000`, iter=`48`, poslato=`40`, primljeno=`17`, tuđih u lokalnoj arhivi=`7`
+  - Proces `0` (`lam=0.707`): eval=`1000`, iter=`48`, poslato=`40`, primljeno=`8`, tuđih u lokalnoj arhivi=`0`
+  - Proces `1` (`lam=1.414`): eval=`1000`, iter=`48`, poslato=`50`, primljeno=`12`, tuđih u lokalnoj arhivi=`2`
+  - Proces `2` (`lam=2.828`): eval=`1000`, iter=`48`, poslato=`42`, primljeno=`18`, tuđih u lokalnoj arhivi=`10`
+  - Proces `3` (`lam=5.657`): eval=`1000`, iter=`48`, poslato=`40`, primljeno=`13`, tuđih u lokalnoj arhivi=`9`
 - **Konačna arhiva (sekvenca -> ocene):**
-  - `TEIYQAGSTPCNGVGGFNCYHPLQSYGFQPTY` -> `(5.7000, 2.3700, 4.9700)`
+  - `TEIYQAGSTPCNGVAGFNCYHPLQVYGFQPTY` -> `(6.3000, 2.5300, 5.4600)`
+  - `TEIYQAGSTPCNGVVGFNCYHPLQSYGFQPTY` -> `(6.2700, 2.5400, 5.4500)`
   - `TEIYQAGSTPCNGVEGFNCYHPLQSYGFQPTY` -> `(5.0100, 2.6900, 4.3400)`
-  - `TEIYQAGSTPCNGVEGFNCYFPLQSYGFQPTY` -> `(2.5000, 5.5000, 1.5000)`
-  - `TEIYQAGSTPCNGVEGFNCYRPLQSYGFQPTY` -> `(2.1900, 3.3700, 1.8400)`
-  - `TEIYQAGSTPCNGVEGFNCYQPLQSYGFQPTY` -> `(2.1900, 3.3700, 1.8400)`
-  - `TEIYQADSKPCNGVEGFNCYFPLQSYGFNPTN` -> `(2.1800, 4.4800, 1.5300)`
-  - `TEIYQAGSTPCNGVAGFNCYFPLQSYGFQPTY` -> `(2.1200, 3.8800, 2.3800)`
-  - `TEIYQAGSTPCNGVRGFNCYYPLQSYGFQPTY` -> `(2.0500, 3.5800, 2.8600)`
-  - `TEIYQAGSTPCNGVKGFNCYFPLQSYGFQPTY` -> `(2.0000, 5.0000, 4.0000)`
+  - `TEIYQAGSTPCNGVAGFNCYYPLQSYGFQPTY` -> `(4.6600, 2.8000, 4.2100)`
+  - `TEIYQAGSRPCNGVEGFNCYFPLQSYGFQPTN` -> `(3.7700, 7.6300, 2.5300)`
 
 ## P5 (4x1, zvezda, različite lam, E=5)
 
 - **Specifični parametri:** `T=1, P=4, topologija=zvezda, lam=[0.707, 1.414, 2.828, 5.657], K=6, E=5`
 
 ### Seme `1`
-- **Ukupno vreme:** `5.02 s` | **Iteracija:** `48.0` (`104.67 ms/iter`)
-- **Evaluacije:** `4000` | **Veličina arhive:** `3` | **HV3D:** `0.3418`
-- **Rasponi ocena (Z | V | I):** `[2.00-7.50] | [3.00-7.63] | [2.53-6.50]`
-- **Razmena ukupno:** poslato `197`, primljeno `71`, tačaka iz drugog procesa u konačnoj arhivi `2`
+- **Ukupno vreme:** `4.96 s` | **Iteracija:** `48.0` (`103.42 ms/iter`)
+- **Evaluacije:** `4000` | **Veličina arhive:** `8` | **HV3D:** `0.2558`
+- **Rasponi ocena (Z | V | I):** `[2.00-6.02] | [2.20-7.63] | [2.53-5.40]`
+- **Razmena ukupno:** poslato `215`, primljeno `71`, tačaka iz drugog procesa u konačnoj arhivi `7`
 - **Statistika po procesu:**
-  - Proces `0` (`lam=0.707`): eval=`1000`, iter=`48`, poslato=`105`, primljeno=`19`, tuđih u lokalnoj arhivi=`0`
-  - Proces `1` (`lam=1.414`): eval=`1000`, iter=`48`, poslato=`35`, primljeno=`15`, tuđih u lokalnoj arhivi=`5`
-  - Proces `2` (`lam=2.828`): eval=`1000`, iter=`48`, poslato=`26`, primljeno=`17`, tuđih u lokalnoj arhivi=`6`
-  - Proces `3` (`lam=5.657`): eval=`1000`, iter=`48`, poslato=`31`, primljeno=`20`, tuđih u lokalnoj arhivi=`6`
+  - Proces `0` (`lam=0.707`): eval=`1000`, iter=`48`, poslato=`111`, primljeno=`15`, tuđih u lokalnoj arhivi=`2`
+  - Proces `1` (`lam=1.414`): eval=`1000`, iter=`48`, poslato=`37`, primljeno=`16`, tuđih u lokalnoj arhivi=`5`
+  - Proces `2` (`lam=2.828`): eval=`1000`, iter=`48`, poslato=`34`, primljeno=`19`, tuđih u lokalnoj arhivi=`7`
+  - Proces `3` (`lam=5.657`): eval=`1000`, iter=`48`, poslato=`33`, primljeno=`21`, tuđih u lokalnoj arhivi=`7`
 - **Konačna arhiva (sekvenca -> ocene):**
-  - `TEIYQAGSTPCNGVAGFNCYHPLQSYGFQPTY` -> `(7.5000, 3.0000, 6.5000)`
+  - `TEIYQAGSTPCNGVAGINCYHPLQSYGFQPTY` -> `(6.0200, 2.2000, 5.4000)`
+  - `TEIYQAGSTPCNGVIGFNCYHPLQSYGFQPTY` -> `(5.9700, 2.4500, 5.1900)`
+  - `TEIYQAGSTPCNGVLGFNCYHPLQSYGFQPTY` -> `(5.9600, 2.4600, 5.1900)`
+  - `TEIYQAGSTPCNGVEGFNCYHPLQSYGFQPTY` -> `(5.0100, 2.6900, 4.3400)`
   - `TEIYQAGSRPCNGVEGFNCYFPLQSYGFQPTN` -> `(3.7700, 7.6300, 2.5300)`
+  - `TEIYQAGSTPCNGVVGFNCYYPLQSYGFQPTY` -> `(2.6400, 2.9000, 2.6300)`
+  - `TEIYQAGSTPCNGVKGFNCYNPLQSYGFQPTY` -> `(2.2400, 3.1300, 2.8300)`
   - `TEIYQAGSTPCNGVKGFNCYFPLQSYGFQPTY` -> `(2.0000, 5.0000, 4.0000)`
 
 ### Seme `42`
-- **Ukupno vreme:** `5.07 s` | **Iteracija:** `48.0` (`105.71 ms/iter`)
+- **Ukupno vreme:** `5.11 s` | **Iteracija:** `48.0` (`106.48 ms/iter`)
 - **Evaluacije:** `4000` | **Veličina arhive:** `4` | **HV3D:** `0.2466`
 - **Rasponi ocena (Z | V | I):** `[3.98-4.75] | [2.18-9.00] | [3.00-4.21]`
 - **Razmena ukupno:** poslato `104`, primljeno `38`, tačaka iz drugog procesa u konačnoj arhivi `3`
@@ -226,74 +228,72 @@
   - `TEIYQAGSTPCNGVEGFNCYHPLQSYGFQPTF` -> `(3.9800, 2.5400, 3.4700)`
 
 ### Seme `100`
-- **Ukupno vreme:** `5.08 s` | **Iteracija:** `48.0` (`105.84 ms/iter`)
-- **Evaluacije:** `4000` | **Veličina arhive:** `8` | **HV3D:** `0.2806`
-- **Rasponi ocena (Z | V | I):** `[1.64-7.50] | [3.00-5.50] | [1.50-6.50]`
-- **Razmena ukupno:** poslato `264`, primljeno `62`, tačaka iz drugog procesa u konačnoj arhivi `6`
+- **Ukupno vreme:** `5.21 s` | **Iteracija:** `48.0` (`108.46 ms/iter`)
+- **Evaluacije:** `4000` | **Veličina arhive:** `6` | **HV3D:** `0.2305`
+- **Rasponi ocena (Z | V | I):** `[1.67-6.27] | [2.54-6.85] | [2.24-5.45]`
+- **Razmena ukupno:** poslato `233`, primljeno `66`, tačaka iz drugog procesa u konačnoj arhivi `5`
 - **Statistika po procesu:**
-  - Proces `0` (`lam=0.707`): eval=`1000`, iter=`48`, poslato=`132`, primljeno=`16`, tuđih u lokalnoj arhivi=`3`
-  - Proces `1` (`lam=1.414`): eval=`1000`, iter=`48`, poslato=`48`, primljeno=`12`, tuđih u lokalnoj arhivi=`3`
-  - Proces `2` (`lam=2.828`): eval=`1000`, iter=`48`, poslato=`42`, primljeno=`17`, tuđih u lokalnoj arhivi=`4`
-  - Proces `3` (`lam=5.657`): eval=`1000`, iter=`48`, poslato=`42`, primljeno=`17`, tuđih u lokalnoj arhivi=`5`
+  - Proces `0` (`lam=0.707`): eval=`1000`, iter=`48`, poslato=`114`, primljeno=`15`, tuđih u lokalnoj arhivi=`0`
+  - Proces `1` (`lam=1.414`): eval=`1000`, iter=`48`, poslato=`44`, primljeno=`16`, tuđih u lokalnoj arhivi=`4`
+  - Proces `2` (`lam=2.828`): eval=`1000`, iter=`48`, poslato=`39`, primljeno=`17`, tuđih u lokalnoj arhivi=`5`
+  - Proces `3` (`lam=5.657`): eval=`1000`, iter=`48`, poslato=`36`, primljeno=`18`, tuđih u lokalnoj arhivi=`5`
 - **Konačna arhiva (sekvenca -> ocene):**
-  - `TEIYQAGSTPCNGVAGFNCYHPLQSYGFQPTY` -> `(7.5000, 3.0000, 6.5000)`
-  - `TEIYQAGSTPCNGVEGFNCYFPLQSYGFQPTY` -> `(2.5000, 5.5000, 1.5000)`
-  - `TEIYQAGSKPCEGVEGFNCYHPLQSYGFQPTN` -> `(2.2100, 4.0500, 1.6200)`
-  - `TEIYQAGSTPCNGVEGFNCYRPLQSYGFQPTY` -> `(2.1900, 3.3700, 1.8400)`
-  - `TEIYQAGSTPCNGVAGFNCYFPLQSYGFQPTY` -> `(2.1200, 3.8800, 2.3800)`
-  - `TEIYQAGSHPCNGVEGFNCYFPLQSYGFQPTN` -> `(2.1100, 4.7000, 1.5200)`
-  - `TEIYQAGSTPCNGVEGFNCYYPIQSYGFQPTY` -> `(2.0400, 4.1200, 1.5300)`
-  - `TEIYQAGDTPCNGVKGFNCYFPLQSYGFQPTY` -> `(1.6400, 3.9000, 2.8800)`
+  - `TEIYQAGSTPCNGVVGFNCYHPLQSYGFQPTY` -> `(6.2700, 2.5400, 5.4500)`
+  - `TEIYQAGSTPCNGVEGFNCYHPLQSYGFQPTY` -> `(5.0100, 2.6900, 4.3400)`
+  - `TEIYQAGSEPCNGVEGFNCYFPLQSYGFQPTN` -> `(3.2900, 6.8500, 2.2400)`
+  - `TEIYQAGSTPCNGVVGFNCYYPLQSYGFQPTY` -> `(2.6400, 2.9000, 2.6300)`
+  - `TEIYQAGSTPCNGVMGFNCYFPLQSYGFQPTY` -> `(1.7800, 3.9500, 2.4600)`
+  - `TQIYQAGSTPCNGVRGFNCYFPLQSYGFQPTY` -> `(1.6700, 3.9000, 2.7900)`
 
 ## P6 (4x1, prsten, različite lam, E=1)
 
 - **Specifični parametri:** `T=1, P=4, topologija=prsten, lam=[0.707, 1.414, 2.828, 5.657], K=6, E=1`
 
 ### Seme `1`
-- **Ukupno vreme:** `5.05 s` | **Iteracija:** `48.0` (`105.27 ms/iter`)
-- **Evaluacije:** `4000` | **Veličina arhive:** `3` | **HV3D:** `0.3418`
-- **Rasponi ocena (Z | V | I):** `[2.00-7.50] | [3.00-7.63] | [2.53-6.50]`
-- **Razmena ukupno:** poslato `670`, primljeno `69`, tačaka iz drugog procesa u konačnoj arhivi `2`
+- **Ukupno vreme:** `5.16 s` | **Iteracija:** `48.0` (`107.42 ms/iter`)
+- **Evaluacije:** `4000` | **Veličina arhive:** `6` | **HV3D:** `0.2561`
+- **Rasponi ocena (Z | V | I):** `[2.00-6.57] | [2.65-6.85] | [2.22-5.70]`
+- **Razmena ukupno:** poslato `790`, primljeno `49`, tačaka iz drugog procesa u konačnoj arhivi `6`
 - **Statistika po procesu:**
-  - Proces `0` (`lam=0.707`): eval=`1000`, iter=`48`, poslato=`170`, primljeno=`12`, tuđih u lokalnoj arhivi=`1`
-  - Proces `1` (`lam=1.414`): eval=`1000`, iter=`48`, poslato=`161`, primljeno=`19`, tuđih u lokalnoj arhivi=`3`
-  - Proces `2` (`lam=2.828`): eval=`1000`, iter=`48`, poslato=`171`, primljeno=`16`, tuđih u lokalnoj arhivi=`3`
-  - Proces `3` (`lam=5.657`): eval=`1000`, iter=`48`, poslato=`168`, primljeno=`22`, tuđih u lokalnoj arhivi=`2`
+  - Proces `0` (`lam=0.707`): eval=`1000`, iter=`48`, poslato=`200`, primljeno=`10`, tuđih u lokalnoj arhivi=`2`
+  - Proces `1` (`lam=1.414`): eval=`1000`, iter=`48`, poslato=`199`, primljeno=`11`, tuđih u lokalnoj arhivi=`5`
+  - Proces `2` (`lam=2.828`): eval=`1000`, iter=`48`, poslato=`201`, primljeno=`13`, tuđih u lokalnoj arhivi=`6`
+  - Proces `3` (`lam=5.657`): eval=`1000`, iter=`48`, poslato=`190`, primljeno=`15`, tuđih u lokalnoj arhivi=`5`
 - **Konačna arhiva (sekvenca -> ocene):**
-  - `TEIYQAGSTPCNGVAGFNCYHPLQSYGFQPTY` -> `(7.5000, 3.0000, 6.5000)`
-  - `TEIYQAGSRPCNGVEGFNCYFPLQSYGFQPTN` -> `(3.7700, 7.6300, 2.5300)`
+  - `TEIYQAGSTPCNGVSGFNCYHPLQSYGFQPTY` -> `(6.5700, 2.6500, 5.7000)`
+  - `TEIYQAGSKPCNGVEGFNCYFPLQSHGFQPTN` -> `(3.3000, 6.6800, 2.2200)`
+  - `TEIYQAGSEPCNGVEGFNCYFPLQSYGFQPTN` -> `(3.2900, 6.8500, 2.2400)`
+  - `TEIYQAGSTPCNGVRGFNCYDPLQSYGFQPTY` -> `(2.2500, 2.6800, 2.5200)`
+  - `TEIYQAGSTPCNGVKGFNCYNPLQSYGFQPTY` -> `(2.2400, 3.1300, 2.8300)`
   - `TEIYQAGSTPCNGVKGFNCYFPLQSYGFQPTY` -> `(2.0000, 5.0000, 4.0000)`
 
 ### Seme `42`
-- **Ukupno vreme:** `5.08 s` | **Iteracija:** `48.0` (`105.86 ms/iter`)
-- **Evaluacije:** `4000` | **Veličina arhive:** `4` | **HV3D:** `0.2403`
-- **Rasponi ocena (Z | V | I):** `[2.00-4.50] | [1.55-9.00] | [3.00-4.00]`
-- **Razmena ukupno:** poslato `369`, primljeno `34`, tačaka iz drugog procesa u konačnoj arhivi `4`
+- **Ukupno vreme:** `5.15 s` | **Iteracija:** `48.0` (`107.37 ms/iter`)
+- **Evaluacije:** `4000` | **Veličina arhive:** `3` | **HV3D:** `0.2284`
+- **Rasponi ocena (Z | V | I):** `[3.46-4.50] | [2.22-9.00] | [3.00-3.53]`
+- **Razmena ukupno:** poslato `280`, primljeno `26`, tačaka iz drugog procesa u konačnoj arhivi `3`
 - **Statistika po procesu:**
-  - Proces `0` (`lam=0.707`): eval=`1000`, iter=`48`, poslato=`88`, primljeno=`7`, tuđih u lokalnoj arhivi=`2`
-  - Proces `1` (`lam=1.414`): eval=`1000`, iter=`48`, poslato=`97`, primljeno=`7`, tuđih u lokalnoj arhivi=`1`
-  - Proces `2` (`lam=2.828`): eval=`1000`, iter=`48`, poslato=`90`, primljeno=`12`, tuđih u lokalnoj arhivi=`4`
-  - Proces `3` (`lam=5.657`): eval=`1000`, iter=`48`, poslato=`94`, primljeno=`8`, tuđih u lokalnoj arhivi=`4`
+  - Proces `0` (`lam=0.707`): eval=`1000`, iter=`48`, poslato=`68`, primljeno=`6`, tuđih u lokalnoj arhivi=`2`
+  - Proces `1` (`lam=1.414`): eval=`1000`, iter=`48`, poslato=`74`, primljeno=`6`, tuđih u lokalnoj arhivi=`1`
+  - Proces `2` (`lam=2.828`): eval=`1000`, iter=`48`, poslato=`66`, primljeno=`9`, tuđih u lokalnoj arhivi=`3`
+  - Proces `3` (`lam=5.657`): eval=`1000`, iter=`48`, poslato=`72`, primljeno=`5`, tuđih u lokalnoj arhivi=`3`
 - **Konačna arhiva (sekvenca -> ocene):**
   - `TEIYQAGSKPCNGVEGFNCYFPLQSYGFQPTN` -> `(4.5000, 9.0000, 3.0000)`
-  - `SEIYQAGSTPCNGVRGFNCYHPLRSYGFQPTY` -> `(3.7000, 1.9500, 3.4200)`
-  - `TEIYQAGSTPCNGVPGENCYHPLQSYGFQPTY` -> `(3.6900, 1.5500, 3.4600)`
-  - `TEIYQAGSTPCNGVKGFNCYFPLQSYGFQPTY` -> `(2.0000, 5.0000, 4.0000)`
+  - `TEIYQAGSTPCNGVQGFNCYHPLQNYGFQPTY` -> `(3.9400, 2.2200, 3.5300)`
+  - `TEIYQAGSTPCNGVQGFNCYHPLQSYGFQPTH` -> `(3.4600, 2.2400, 3.1000)`
 
 ### Seme `100`
-- **Ukupno vreme:** `5.07 s` | **Iteracija:** `48.0` (`105.73 ms/iter`)
-- **Evaluacije:** `4000` | **Veličina arhive:** `6` | **HV3D:** `0.3284`
-- **Rasponi ocena (Z | V | I):** `[2.00-6.27] | [1.33-9.00] | [3.00-6.15]`
-- **Razmena ukupno:** poslato `878`, primljeno `90`, tačaka iz drugog procesa u konačnoj arhivi `6`
+- **Ukupno vreme:** `5.13 s` | **Iteracija:** `48.0` (`106.97 ms/iter`)
+- **Evaluacije:** `4000` | **Veličina arhive:** `4` | **HV3D:** `0.2541`
+- **Rasponi ocena (Z | V | I):** `[2.46-6.27] | [2.54-7.63] | [2.53-5.45]`
+- **Razmena ukupno:** poslato `749`, primljeno `67`, tačaka iz drugog procesa u konačnoj arhivi `3`
 - **Statistika po procesu:**
-  - Proces `0` (`lam=0.707`): eval=`1000`, iter=`48`, poslato=`216`, primljeno=`17`, tuđih u lokalnoj arhivi=`1`
-  - Proces `1` (`lam=1.414`): eval=`1000`, iter=`48`, poslato=`225`, primljeno=`18`, tuđih u lokalnoj arhivi=`4`
-  - Proces `2` (`lam=2.828`): eval=`1000`, iter=`48`, poslato=`220`, primljeno=`28`, tuđih u lokalnoj arhivi=`6`
-  - Proces `3` (`lam=5.657`): eval=`1000`, iter=`48`, poslato=`217`, primljeno=`27`, tuđih u lokalnoj arhivi=`6`
+  - Proces `0` (`lam=0.707`): eval=`1000`, iter=`48`, poslato=`198`, primljeno=`13`, tuđih u lokalnoj arhivi=`2`
+  - Proces `1` (`lam=1.414`): eval=`1000`, iter=`48`, poslato=`188`, primljeno=`11`, tuđih u lokalnoj arhivi=`0`
+  - Proces `2` (`lam=2.828`): eval=`1000`, iter=`48`, poslato=`183`, primljeno=`22`, tuđih u lokalnoj arhivi=`3`
+  - Proces `3` (`lam=5.657`): eval=`1000`, iter=`48`, poslato=`180`, primljeno=`21`, tuđih u lokalnoj arhivi=`3`
 - **Konačna arhiva (sekvenca -> ocene):**
   - `TEIYQAGSTPCNGVVGFNCYHPLQSYGFQPTY` -> `(6.2700, 2.5400, 5.4500)`
-  - `SEIYQAGSTPCNGVRGPNCYHPLQSYGFQPTY` -> `(6.1900, 1.3300, 6.1500)`
   - `TEIYQAGSTPCNGVEGFNCYHPLQSYGFQPTY` -> `(5.0100, 2.6900, 4.3400)`
-  - `TEIYQAGSTPCNGVKGFNCYHPLQSYGFQPTY` -> `(4.9900, 2.6300, 4.5900)`
-  - `TEIYQAGSKPCNGVEGFNCYFPLQSYGFQPTN` -> `(4.5000, 9.0000, 3.0000)`
-  - `TEIYQAGSTPCNGVKGFNCYFPLQSYGFQPTY` -> `(2.0000, 5.0000, 4.0000)`
+  - `TEIYQAGSRPCNGVEGFNCYFPLQSYGFQPTN` -> `(3.7700, 7.6300, 2.5300)`
+  - `TEIYQAGSTPCNGVMGFNCYYPLQSYGFQPTY` -> `(2.4600, 2.9600, 2.6100)`

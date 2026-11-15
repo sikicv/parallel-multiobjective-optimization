@@ -196,7 +196,7 @@ def pokreni(B=4000, P=4, N=50, k=4, M=20, lam=2.0, G=100, K=6, E=5,
             args=(i, ulazni_redovi[i], izlazni, rez_red, lams[i],
                   startna_sekvenca, [seme, i], B_po_procesu, N, k, M, G, K, E)))
 
-    t0 = time.perf_counter()
+    """t0 = time.perf_counter()
     for p in procesi:
         p.start()
     for p in procesi:
@@ -208,6 +208,29 @@ def pokreni(B=4000, P=4, N=50, k=4, M=20, lam=2.0, G=100, K=6, E=5,
         except queue_mod.Empty:
             rezultati.append({"id": None, "greska": "proces nije javio rezultat",
                               "arhiva": []})
+    vreme = time.perf_counter() - t0"""
+
+    t0 = time.perf_counter()
+    for p in procesi:
+        p.start()
+
+    rezultati = []
+    while len(rezultati) < P:
+        try:
+            rezultati.append(rez_red.get(timeout=0.5))
+        except queue_mod.Empty:
+            if not any(p.is_alive() for p in procesi):
+                try:
+                    rezultati.append(rez_red.get_nowait())
+                except queue_mod.Empty:
+                    break
+
+    for p in procesi:
+        p.join()
+
+    while len(rezultati) < P:
+        rezultati.append({"id": None, "greska": "proces nije javio rezultat",
+                          "arhiva": []})
     vreme = time.perf_counter() - t0
 
     rezultati.sort(key=lambda r: r["id"] if r["id"] is not None else 999)
